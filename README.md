@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/FullStackAbhi/Data-Structure-Algorithm/tree/master/0049-group-anagrams) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/FullStackAbhi/Data-Structure-Algorithm/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0560-subarray-sum-equals-k](https://github.com/FullStackAbhi/Data-Structure-Algorithm/tree/master/0560-subarray-sum-equals-k) |
+| [0904-fruit-into-baskets](https://github.com/FullStackAbhi/Data-Structure-Algorithm/tree/master/0904-fruit-into-baskets) |
 | [0994-rotting-oranges](https://github.com/FullStackAbhi/Data-Structure-Algorithm/tree/master/0994-rotting-oranges) |
 ## Matrix
 |  |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/FullStackAbhi/Data-Structure-Algorithm/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/FullStackAbhi/Data-Structure-Algorithm/tree/master/0076-minimum-window-substring) |
 | [0560-subarray-sum-equals-k](https://github.com/FullStackAbhi/Data-Structure-Algorithm/tree/master/0560-subarray-sum-equals-k) |
+| [0904-fruit-into-baskets](https://github.com/FullStackAbhi/Data-Structure-Algorithm/tree/master/0904-fruit-into-baskets) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/FullStackAbhi/Data-Structure-Algorithm/tree/master/0076-minimum-window-substring) |
+| [0904-fruit-into-baskets](https://github.com/FullStackAbhi/Data-Structure-Algorithm/tree/master/0904-fruit-into-baskets) |
 ## Memoization
 |  |
 | ------- |
